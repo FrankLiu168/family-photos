@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/uploads/
+backend/.env
+backend/tmp/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Docker
+dockers/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
